@@ -24,7 +24,7 @@ chmod +x setup-project.sh
 ----
 this will fetch all necessary 3rd-party libraries.
 
-Now your QtQuickVcp repository should set up. Open Qt Creator and open the QtQuickVcp.pro 
+Now your QtQuickVcp repository should be set up. Open Qt Creator and open the QtQuickVcp.pro 
 file. Build the project for your working desktop Qt version in release mode, After the build
 went through go to the build directory and run
 ----
