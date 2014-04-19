@@ -17,7 +17,7 @@ First make sure you have all the requirements installed:
 * https://code.google.com/p/protobuf/[protobuf] - you need a very recent development version
 * http://zeromq.org/[zeromq] - the version from your distro might be sufficient
 
-When you have all the requirements installed clone the https://github.com/strahlex/QtQuickVcp[QtQuickVcp repo] and run
+After you have all the requirements installed clone the https://github.com/strahlex/QtQuickVcp[QtQuickVcp repo] and run
 ----
 chmod +x setup-project.sh
 ./setup-project.sh
