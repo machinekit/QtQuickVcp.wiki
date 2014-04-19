@@ -49,8 +49,9 @@ Contributing
 
 Work flow
 ^^^^^^^^^
-To contribute to the project start with forking the git repository. After you have
-coded some cool new stuff please create a pull request.
+. Create an issue in the issue tracker (e.g. Fan control missing)
+. Fork the git repository.
+. After you have coded some cool new stuff please create a pull request and link it to the issue.
 
 TODOs
 ^^^^^
