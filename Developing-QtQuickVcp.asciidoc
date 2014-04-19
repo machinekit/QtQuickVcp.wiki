@@ -1,0 +1,11 @@
+This wiki page is for developers who want to extend the functionality of QtQuickVcp.
+
+Creating new QML based Components
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+Creating new C++ based Components
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+Creating a new QML module
+~~~~~~~~~~~~~~~~~~~~~~~~~
+
