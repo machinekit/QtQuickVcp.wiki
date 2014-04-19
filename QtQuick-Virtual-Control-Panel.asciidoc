@@ -52,7 +52,7 @@ git checkout <version>
 Next you have to modify the two paths concerning Qt Creator in the file *paths.pri* inside the QtQuickVcp directory:
 ----
 QTCREATOR_SOURCE_DIR=<path to Qt Creator source>
-QTCREATOR_INSTALL_DIR=<path to Qt Creator inside SDK>
+QTCREATOR_INSTALL_DIR=<path to Qt SDK>/Tools/QtCreator/
 ----
 
 Then open the project *qmldesigner/machinekitplugin/machinekitplugin.pro* in Qt Creator and build it in Release mode. You should now have the Qt Quick Designer plugin installed.
