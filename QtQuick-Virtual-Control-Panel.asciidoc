@@ -55,7 +55,7 @@ QTCREATOR_SOURCE_DIR=<path to Qt Creator source>
 QTCREATOR_INSTALL_DIR=<path to Qt SDK>/Tools/QtCreator/
 ----
 
-Then open the project *qmldesigner/machinekitplugin/machinekitplugin.pro* in Qt Creator and build it in Release mode. You should now have the Qt Quick Designer plugin installed.
+Then open the project *qmldesigner/machinekitplugin/machinekitplugin.pro* from your QtQuickVcp directory in Qt Creator and build it in Release mode. You should now have the Qt Quick Designer plugin installed.
 
 Creating UIs
 ~~~~~~~~~~~~
