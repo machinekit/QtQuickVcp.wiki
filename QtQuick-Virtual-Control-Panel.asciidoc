@@ -41,7 +41,7 @@ Installing the Qt Quick Designer plugin
 If you want to add and edit Machinekit Components from the Qt Quick Designer integrated into Qt Creator
 you have install a plugin.
 
-Start by downloading the Qt Creator sources. Replace the *version* with the Qt Creator version you have installed e.g. *3.1.0*
+Start by downloading the Qt Creator sources. Replace the *version* with the Qt Creator version you have installed e.g. *v3.1.0*
 ----
 cd ~/bin
 git clone https://git.gitorious.org/qt-creator/qt-creator.git
