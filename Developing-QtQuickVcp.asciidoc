@@ -17,8 +17,10 @@ Creating new QML based Components
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 QML files are the preferred way of creating new visual QtQuickVcp Components. Just create a new QML file
 using the New File dialog and then you can either use the Qt Quick Desinger or the text editor to develop
-your components. A good way to start is looking at the existing QML Components and how they are implemented.
-Please make sure you use of http://qt-project.org/doc/qt-5/qtquick-usecase-layouts.html[anchors or layout] based positioning wherever possible.
+your components. I recommend you to use the text editor as you will learn how to use make use of QtQuick faster and the Designer is currently far from perfect.
+
+A good way to start is looking at the existing QML Components and how they are implemented.
+Please make sure you use of http://qt-project.org/doc/qt-5/qtquick-usecase-layouts.html[anchors or layout] based positioning wherever possible as it saves computation power and makes your UIs scaleable.
 
 Adding QML files to the QML module
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
@@ -28,6 +30,7 @@ You need to add the newly created QML files to following places in order to make
 * *.qrc file of the module*
 * *plugin.cpp of the module* to the *qmldir structure*
 * *.metainfo file of the Qt Quick Designer plugin*
+
 Creating new C++ based Components
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 TODO
