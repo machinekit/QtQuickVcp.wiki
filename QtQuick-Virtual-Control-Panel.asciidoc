@@ -1,3 +1,5 @@
+What is QtQuickVcp?
+~~~~~~~~~~~~~~~~~~
 QtQuickVcp is a Machinekit component which adds the ability create new user interfaces for 
 Machinekit. Unlike http://www.linuxcnc.org/docs/2.5/html/gui/gladevcp.html[GladeVCP] all user interface
 functionality can be implemented in QML only.
@@ -5,3 +7,46 @@ functionality can be implemented in QML only.
 QtQuickVcp is designed with the aspect of remote interfaces on mobile devices and embedded systems
 in mind. A UI is designed once for a specific form factor and can then be deployed to any mobile, embedded
 or desktop device over the network.
+
+Installing QtQuickVcp
+~~~~~~~~~~~~~~~~~~~~~
+First make sure you have all the requirements installed:
+
+.Requirements
+* http://qt-project.org/downloads[Qt SDK] for Qt 5.2.1 or newer
+* https://code.google.com/p/protobuf/[protobuf] - you need a very recent development version
+* http://zeromq.org/[zeromq] - the version from your distro might be sufficient
+
+When you have all the requirements installed clone the https://github.com/strahlex/QtQuickVcp[QtQuickVcp repo] and run
+----
+chmod +x setup-project.sh
+./setup-project.sh
+----
+this will fetch all necessary 3rd-party libraries.
+
+Now your QtQuickVcp repository should set up. Open Qt Creator and open the QtQuickVcp.pro 
+file. Build the project for your working desktop Qt version in release mode, After the build
+went through go to the build directory and run
+----
+make install
+----
+Now you should have a working QtQuickVcp installed to your Qt version. 
+
+Creating UIs
+~~~~~~~~~~~~
+TODO...
+
+Contributing
+~~~~~~~~~~~~
+
+Work flow
+^^^^^^^^^
+To contribute to the project start with forking the git repository. After you have
+coded some cool new stuff please create a pull request.
+
+TODOs
+^^^^^
+* Make this documentation more complete and easier to understand.
+* Backport all GladeVcp components
+* Create a nice GCode preview
+* Extend QtQuickVcp by .......
