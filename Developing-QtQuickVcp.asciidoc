@@ -1,11 +1,37 @@
 This wiki page is for developers who want to extend the functionality of QtQuickVcp.
 
+Choosing the right QML module
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+QtQuickVcp is split into several QML modules:
+
+* *Machinekit.HalRemote* - Non GUI HAL remote pins and components
+* *Machinekit.HalRemote.Controls* - UI items such as Slider and ProgressBar combined with HAL pins
+* *Machinekit.Controls* - Generic UI items not combined with HAL pins (can be used for non HAL projects)
+* *Machinekit.PathView* - GCode path and progress views
+* *Machinekit.VideoView* - Video views, e.g. for mjpeg-webcam streams
+
+You can find these modules as *separate folders* in the *src* folder of QtQuickVcp. E.g. the folder
+containing the module *Machinekit.HalRemote* is *src/halremote*
+
 Creating new QML based Components
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+QML files are the preferred way of creating new visual QtQuickVcp Components. Just create a new QML file
+using the New File dialog and then you can either use the Qt Quick Desinger or the text editor to develop
+your components. A good way to start is looking at the existing QML Components and how they are implemented.
+Please make sure you use of http://qt-project.org/doc/qt-5/qtquick-usecase-layouts.html[anchors or layout] based positioning wherever possible.
 
+Adding QML files to the QML module
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+You need to add the newly created QML files to following places in order to make them work when the QML module is deployed.
+
+* *.pro file of the module* to the *QML_FILES* variable
+* *.qrc file of the module*
+* *plugin.cpp of the module* to the *qmldir structure*
+* *.metainfo file of the Qt Quick Designer plugin*
 Creating new C++ based Components
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+TODO
 
 Creating a new QML module
 ~~~~~~~~~~~~~~~~~~~~~~~~~
-
+TODO
