@@ -1,5 +1,5 @@
 QtQuickVcp is a Machinekit component which adds the ability create new user interfaces for 
-Machinekit. Unlike [GladeVCP]http://www.linuxcnc.org/docs/2.5/html/gui/gladevcp.html all user interface
+Machinekit. Unlike (GladeVCP)http://www.linuxcnc.org/docs/2.5/html/gui/gladevcp.html all user interface
 functionality can be implemented in QML only.
 
 QtQuickVcp is designed with the aspect of remote interfaces on mobile devices and embedded systems
