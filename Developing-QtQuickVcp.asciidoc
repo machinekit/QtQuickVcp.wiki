@@ -35,7 +35,7 @@ You need to add the newly created QML files to following places in order to make
 
 Creating new C++ based Components
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-For some functionality it is necessary to develop C++ based QtQuickVcp Components. This may include visual items that need access to native OpenGL painting instructions, visual items that use QPainter to paint on a canvas and non visual items that need performance, access to Qt/C++ functionality or native C/C++ libraries.
+For some functionality it is necessary to develop C\++ based QtQuickVcp Components. This may include visual items that need access to native OpenGL painting instructions, visual items that use QPainter to paint on a canvas and non visual items that need performance, access to Qt/C++ functionality or native C/C++ libraries.
 
 Adding C++ classes to the QML module
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
