@@ -12,7 +12,7 @@ QtQuickVcp is split into several QML modules:
 * *Machinekit.PathView* - GCode path and progress views
 * *Machinekit.VideoView* - Video views, e.g. for mjpeg-webcam streams
 
-You can find these modules as *separate folders* in the *src* folder of QtQuickVcp. E.g. the folder
+You can find these modules as *separate folders* inside the *src* folder of QtQuickVcp. E.g. the folder
 containing the module *Machinekit.HalRemote* is *src/halremote*
 
 Creating new QML based Components
@@ -35,7 +35,14 @@ You need to add the newly created QML files to following places in order to make
 
 Creating new C++ based Components
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-TODO
+For some functionality it is necessary to develop C++ based QtQuickVcp Components. This may include visual items that need access to native OpenGL painting instructions, visual items that use QPainter to paint on a canvas and non visual items that need performance, access to Qt/C++ functionality or native C/C++ libraries.
+
+Adding C++ classes to the QML module
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+You need to add the C++ classes to following places in order to make them work when the QML module is deployed.
+
+* *plugin.cpp of the module* with *qmlRegisterType*
+* *.metainfo file of the Qt Quick Designer plugin*
 
 Creating a new QML module
 ~~~~~~~~~~~~~~~~~~~~~~~~~
