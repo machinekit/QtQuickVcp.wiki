@@ -31,7 +31,7 @@ You need to add the newly created QML files to following places in order to make
 * *.pro file of the module* to the *QML_FILES* variable
 * *.qrc file of the module*
 * *plugin.cpp of the module* to the *qmldir structure*
-* *.metainfo file of the Qt Quick Designer plugin*
+* *.metainfo file in designer folder*
 
 Creating new C++ based Components
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
@@ -47,3 +47,9 @@ You need to add the C++ classes to following places in order to make them work w
 Creating a new QML module
 ~~~~~~~~~~~~~~~~~~~~~~~~~
 TODO
+
+Adding the QML module to the project
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+* QtQuickVcp.pro (OTHER_FILES, doc folder)
+* src/src.pro
+* doc/config/qtquickvcp-project.qdocconf (sourcedirs)
