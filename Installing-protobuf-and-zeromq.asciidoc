@@ -75,6 +75,34 @@ https://gist.github.com/strahlex/10585771
 
 Linux
 ~~~~~
+Debian Wheezy 64-bit
+
+Enable 3D acceleration and add user to vboxguest and video for OpenGL to work.
+
+----
+sudo apt-get install build-essential subversion dh-autoreconf libgl1-mesa-dev
+
+mkdir tmp
+cd tmp
+svn checkout http://protobuf.googlecode.com/svn/trunk/ protobuf-read-only
+cd protobuf-read-only
+./autogen.sh
+./configure
+make
+sudo make install
+
+cd ..
+
+git clone https://github.com/zeromq/zeromq4-x.git
+cd zeromq4-x
+./autogen.sh
+./configure     # add other options here
+make
+make check
+sudo make install
+----
+
+
 TODO
 
 Windows
