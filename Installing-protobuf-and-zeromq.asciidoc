@@ -79,6 +79,8 @@ Debian Wheezy 64-bit
 
 Enable 3D acceleration and add user to vboxguest and video for OpenGL to work.
 
+Use this script: https://gist.github.com/strahlex/e4b9137710e23723ab7a or
+
 ----
 sudo apt-get install build-essential subversion dh-autoreconf libgl1-mesa-dev
 
