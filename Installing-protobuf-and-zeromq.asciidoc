@@ -51,7 +51,7 @@ svn checkout http://protobuf.googlecode.com/svn/tags/2.5.0/ protobuf-read-only
 cd protobuf-read-only
 
 ./autogen.sh
-./configure --host=arm-eabi --with-sysroot=$SYSROOT CC=$CC CXX=$CXX --enable-cross-compile --with-protoc=protoc LIBS="-lc" --prefix=$OUTPUT_DIR
+./configure --enable-static --disable-shared --host=arm-eabi --with-sysroot=$SYSROOT CC=$CC CXX=$CXX --enable-cross-compile --with-protoc=protoc LIBS="-lc" --prefix=$OUTPUT_DIR
 make
 sudo make install
 ----
