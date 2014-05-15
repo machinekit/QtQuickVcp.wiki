@@ -72,7 +72,7 @@ sudo port install m4
 sudo port install autoconf
 ----
 
-ZermoMQ
+ZeroMQ
 ^^^^^^^
 https://github.com/drewcrawford/libzmq-ios + 
 Not compiling yet solution is upcoming: https://github.com/drewcrawford/libsodium-ios/commit/def989939194188710124c6e574b14257bed3085
