@@ -71,11 +71,24 @@ sudo port install libtool automake m4 autoconf pkgconfig zmq-devel py-protobuf p
 
 ZeroMQ
 ^^^^^^^
-https://github.com/strahlex/libzmq-ios
+Installs ZeroMQ libraries for iOS to '/opt/zeromq-ios'
+----
+mdir tmp
+cd tmp
+git clone https://github.com/strahlex/libzmq-ios
+cd libzmq-ios
+chmod +x libzmq-ios.sh
+sudo ./libzmq-ios.sh
+----
 
 protobuf
 ^^^^^^^^
-https://gist.github.com/strahlex/10585771
+See https://gist.github.com/strahlex/10585771 installs protobuf to /opt/protobuf-ios
+----
+curl https://gist.githubusercontent.com/strahlex/10585771/raw/5332a281160711795eae7ece509df12580b461d0/build-protobuf-2.5.0.sh --output build-protobuf-2.5.0.sh
+chmod +x build-protobuf-2.5.0.sh
+sudo ./build-protobuf-2.5.0.sh
+----
 
 Linux
 ~~~~~
