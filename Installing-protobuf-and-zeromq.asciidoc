@@ -66,11 +66,7 @@ Prerequirements
 Then run
 ----
 sudo port selfupdate
-sudo port install libtool
-sudo port install automake
-sudo port install m4
-sudo port install autoconf
-sudo port install pkgconfig zmq-devel py-protobuf protobuf-cpp
+sudo port install libtool automake m4 autoconf pkgconfig zmq-devel py-protobuf protobuf-cpp
 ----
 
 ZeroMQ
