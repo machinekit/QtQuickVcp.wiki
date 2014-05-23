@@ -140,11 +140,22 @@ ZeroMQ
 ^^^^^^
 Open a cmd window:
 ----
-cd backslash
+cd /
 git clone https://github.com/zeromq/zeromq4-x.git
 ----
 Now start VS Express 2013 for Desktop and open the solution -C:\zeromq4-x\builds\msvc\msvc.sln- say yes to migrating the project to MSVC2013.
+
+protobuf
+^^^^^^^^
+Open a cmd window:
 ----
+cd /
+----
+
+Python
+----
+----
+
 TODO
 
 Sailfish OS
