@@ -42,8 +42,9 @@ Compile fix: [http://stackoverflow.com/questions/21017296/how-to-build-zeromq-on
     export SYSROOT=$NDK/platform/android-9/arch-arm
     export OUTPUT_DIR=/opt/protobuf-android
 
-    svn checkout http://protobuf.googlecode.com/svn/tags/2.5.0/ protobuf-read-only
-    cd protobuf-read-only
+    git clone https://github.com/google/protobuf.git
+    cd protobuf
+    git checkout 2.6.1
 
     ./autogen.sh
     ./configure --enable-static --disable-shared --host=arm-eabi --with-sysroot=$SYSROOT CC=$CC CXX=$CXX --enable-cross-compile --with-protoc=protoc LIBS="-lc" --prefix=$OUTPUT_DIR
