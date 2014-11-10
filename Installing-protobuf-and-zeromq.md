@@ -9,7 +9,7 @@ Compile fix: [http://stackoverflow.com/questions/21017296/how-to-build-zeromq-on
 
 **Alter and execute the following commands**
 
-    sudo ./android-ndk-r95/build/tools/make-standalone-toolchain.sh --install-dir=/opt/android-toolchain
+    sudo ~/bin/android-ndk/build/tools/make-standalone-toolchain.sh --install-dir=/opt/android-toolchain
     export PATH=/opt/android-toolchain/bin:$PATH
 
 
