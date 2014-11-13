@@ -20,6 +20,7 @@ Compile fix: [http://stackoverflow.com/questions/21017296/how-to-build-zeromq-on
 
     git clone https://github.com/zeromq/zeromq4-x.git
     cd zeromq4-x/
+    git checkout v4.0.5
 
     mv tools/curve_keygen.c tools/curve_keygen.cpp
     sed -i 's/\.c\>/&pp/' tools/Makefile.am
