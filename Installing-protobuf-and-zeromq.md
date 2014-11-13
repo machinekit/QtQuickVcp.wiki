@@ -90,8 +90,9 @@ Use this script: https://gist.github.com/strahlex/e4b9137710e23723ab7a or
 
     mkdir tmp
     cd tmp
-    svn checkout http://protobuf.googlecode.com/svn/tags/2.5.0/ protobuf-read-only
-    cd protobuf-read-only
+    git clone https://github.com/google/protobuf.git
+    cd protobuf
+    git checkout 2.6.1
     ./autogen.sh
     ./configure
     make
@@ -100,7 +101,8 @@ Use this script: https://gist.github.com/strahlex/e4b9137710e23723ab7a or
     cd ..
     
     git clone https://github.com/zeromq/zeromq4-x.git
-    cd zeromq4-x
+    cd zeromq4-x/
+    git checkout v4.0.5
     ./autogen.sh
     ./configure     # add other options here
     make
