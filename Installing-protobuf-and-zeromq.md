@@ -126,7 +126,17 @@ Open a cmd window:
     cd zeromq4-x
     git checkout v4.0.5
 
-Now start VS Express 2013 for Desktop and open the solution -C:\zeromq4-x\builds\msvc\msvc.sln- say yes to migrating the project to MSVC2013.
+Now start VS Express 2013 for Desktop and open the solution -C:\zeromq4-x\builds\msvc\msvc11.sln- say yes to migrating the project to MSVC2013.
+
+Wait a few seconds until parsing the header files is finished. Then select the Release build.
+
+Now right click on the libzmq project in the Solutions Explorer and click build.
+
+Now select the x64 build.
+
+Now right click on the libzmq project in the Solutions Explorer and click build.
+
+Copy the libzmq.dlls in the correct Qt folder.
 
 ### protobuf
 Open a cmd window:
