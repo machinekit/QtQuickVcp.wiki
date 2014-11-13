@@ -117,13 +117,14 @@ VirtualBox Users: Enable 3D acceleration and install VirtualBox Guest Additions 
 * Install Qt SDK for Windows (Use the MSVC2013 versions)
 * Install Python 2.7 and add the install folder to the Path environemnt variable
 * Install a command line git client (the GitHub client includes one)
-* Install a command line svn client (http://sourceforge.net/projects/win32svn/)
 
 ### ZeroMQ
 Open a cmd window:
 
     cd /
     git clone https://github.com/zeromq/zeromq4-x.git
+    cd zeromq4-x
+    git checkout v4.0.5
 
 Now start VS Express 2013 for Desktop and open the solution -C:\zeromq4-x\builds\msvc\msvc.sln- say yes to migrating the project to MSVC2013.
 
@@ -131,6 +132,9 @@ Now start VS Express 2013 for Desktop and open the solution -C:\zeromq4-x\builds
 Open a cmd window:
 
     cd /
+    git clone https://github.com/google/protobuf.git
+    cd protobuf
+    git checkout 2.6.1
 
 **TODO**
 
