@@ -3,15 +3,14 @@
 * Install Qt SDK for Android
 * Download and extract Android NDK and SDK
 
-### ZeroMQ
-See: [http://zeromq.org/build:android](http://zeromq.org/build:android) +
-Compile fix: [http://stackoverflow.com/questions/21017296/how-to-build-zeromq-on-windows-with-cygwin](http://stackoverflow.com/questions/21017296/how-to-build-zeromq-on-windows-with-cygwin)
-
-**Alter and execute the following commands**
+### Stand-alone Android toolchain
+First create a Android Stand-alone toolchain:
 
     sudo ~/bin/android-ndk/build/tools/make-standalone-toolchain.sh --install-dir=/opt/android-toolchain
     export PATH=/opt/android-toolchain/bin:$PATH
 
+### ZeroMQ
+**Alter and execute the following commands**
 
     mkdir tmp
     cd tmp/
@@ -22,9 +21,6 @@ Compile fix: [http://stackoverflow.com/questions/21017296/how-to-build-zeromq-on
     cd zeromq4-x/
     git checkout v4.0.5
 
-    mv tools/curve_keygen.c tools/curve_keygen.cpp
-    sed -i 's/\.c\>/&pp/' tools/Makefile.am
-    rm -f tools/.deps/curve_keygen.Po
     ./autogen.sh
     ./configure --enable-static --disable-shared --host=arm-linux-androideabi --prefix=$OUTPUT_DIR \
     LDFLAGS="-L$OUTPUT_DIR/lib" CPPFLAGS="-fPIC -I$OUTPUT_DIR/include" LIBS="-lgcc"
