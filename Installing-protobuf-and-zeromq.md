@@ -136,6 +136,13 @@ Open a cmd window:
     cd protobuf
     git checkout 2.6.1
 
+Now start VS Express 2013 for Desktop and open the solution protobuf\vsprojects\protobuf.sln say yes to migrating the project to MSVC2013.
+
+Wait a few seconds until parsing the header files is finished. Then select the Release build.
+
+Now right click on the libprotobuf project in the Solutions Explorer and click build.
+
+Repeat this step for libprotobuf-lite, libprotoc and protoc.
 **TODO**
 
 # Sailfish OS
