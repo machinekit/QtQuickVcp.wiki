@@ -72,11 +72,11 @@ Installs ZeroMQ libraries for iOS to `/opt/zeromq-ios`
 
 ### protobuf
 
-See https://gist.github.com/strahlex/10585771 installs protobuf to `/opt/protobuf-ios`
+See https://gist.github.com/strahlex/847dc5f320a21f1a9977 installs protobuf to `/opt/protobuf-ios`
 
-    curl    https://gist.githubusercontent.com/strahlex/10585771/raw/5332a281160711795eae7ece509df12580b461d0/build-protobuf-2.5.0.sh --output build-protobuf-2.5.0.sh
-    chmod +x build-protobuf-2.5.0.sh
-    sudo ./build-protobuf-2.5.0.sh
+    curl    https://gist.githubusercontent.com/strahlex/847dc5f320a21f1a9977/raw/f3baa89c9aa7ff3300d4453b847fc3d786d02ba8/build-protobuf-2.6.1.sh --output build-protobuf-2.6.1.sh
+    chmod +x build-protobuf-2.6.1.sh
+    sudo ./build-protobuf-2.6.1.sh
 
 # Linux
 
