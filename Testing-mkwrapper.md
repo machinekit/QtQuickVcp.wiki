@@ -1,4 +1,4 @@
-# Install or Update Machinekit
+## Install or Update Machinekit
 If you have no Machinekit installation please follow the installation steps in the wiki [Debian Packages](http://www.machinekit.io/docs/packages-debian/)
 
 If you already have Machinekit installed make sure it is up to date:
@@ -8,7 +8,7 @@ If you already have Machinekit installed make sure it is up to date:
 
 **NOTE:** When executing the *dist-upgrade* make sure you have only the Debian and the Machinekit repositories activated. Alternatively you can update the according Machinekit packages manually by running `sudo apt-get install <machinekit packages>`. 
 
-# Prepare Machinekit
+## Prepare Machinekit
 For Machinetalk components to work you need to set the *MACHINEKIT_INI* environment variables. This can be automated by adding a bash script to `/etc/profile.d/`.
 
     sudo nano /etc/profile.d/machinekit.sh
@@ -23,3 +23,4 @@ To enable remote communication you have to edit the `REMOTE` variable in the ini
 
 **NOTE:** Enable remote communications only in a **secured private network**. At the moment Machinetalk has no security layer.
 
+## Prepare your Configs
