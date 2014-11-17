@@ -24,3 +24,19 @@ To enable remote communication you have to edit the `REMOTE` variable in the ini
 **NOTE:** Enable remote communications only in a **secured private network**. At the moment Machinetalk has no security layer.
 
 ## Prepare your Configs
+To use mkwrapper and Machinetalk for your existing configurations you have to do 3 modifications.
+
+### Modify the ini-file
+Linuxcnc needs to know which user-inferface it should use. For mkwrapper you need to edit following in the *DISPLAY* section:
+
+    DISPLAY = mkwrapper
+    INTRO_GRAPHIC =
+    INTRO_TIME = 0
+
+### Modify the HAL-file
+For some user-interface you need a running Haltalk server. You can add one to you existing configuration by adding following in the beginning of the HAL-file:
+
+    # start haltalk server
+    loadusr -W haltalk
+
+### Create a Run-Script
