@@ -95,3 +95,11 @@ You can find the **Android** client in the [Google Play Store](https://play.goog
 
 If you an idea how to deploy the **iOS** client besides the Apple App Store please contact me.
 
+## Test it
+Now its time to start your configuration:
+
+    ./<name of your start script>.py
+
+It may be useful to start the configuration at boot: [Starting a Machinekit configuration at boot](https://github.com/strahlex/asciidoc-sandbox/wiki/Starting-a-Machinekit-configuration-at-boot)
+
+Now start the Machinekit-Client on the desired platform. For some networks it may be necessary to enter the IP address of the Machinekit device manually (Unicast).
