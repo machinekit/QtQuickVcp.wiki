@@ -72,3 +72,6 @@ Name it `<name of your configuration>.py` and run `chmod +x <filename>` to make 
     while True:
         sleep(1)
         launcher.check_processes()
+
+### Modifications for 3D Printers
+The Machineface user interface is especially designed for controlling 3D printers. Therefore it features some additional controls for heatbed, extruder temperature and more. It implements following a set of [MCodes](https://github.com/strahlex/TCT3D/blob/revision2/UNIPRINT-3D.ini#L86) as well as a few [HAL signals](https://github.com/strahlex/TCT3D/blob/revision2/UNIPRINT-3D.hal#L610). You may also want to take a look at the source code of Machineface: [DisplayPanel.qml](https://github.com/strahlex/Machineface/blob/master/Machineface/DisplayPanel.qml#L54)
