@@ -40,7 +40,8 @@ For some user-interface you need a running Haltalk server. You can add one to yo
     loadusr -W haltalk
 
 ### Create a Run-Script
-    
+Machinekit configurations need a few actions to be performed before linuxcnc can start. Take a look at the following script and modify it to fit your configuration. 
+
     #!/usr/bin/python
     
     import sys
