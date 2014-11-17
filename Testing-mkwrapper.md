@@ -85,6 +85,13 @@ At the moment two user interfaces based on QtQuickVcp exist:
 
 Clone both user interfaces on your device with Machinekit installed. I recommend forking the user interfaces on GitHub and cloning the fork so you can push modifications upstream quickly. To modify these user interfaces a simple text editor is sufficient. Using a text editor with syntax highlighting for QML might improved the development experience. (e.g. Kate or Qt Creator)
 
-   git clone https://github.com/strahlex/Cetus.git
-   git clone https://github.com/strahlex/Machineface.git
+    git clone https://github.com/strahlex/Cetus.git
+    git clone https://github.com/strahlex/Machineface.git
+
+## Install the Machinekit-Client
+For desktop platforms (**Linux, Windows, Mac**) you can find binaries here: [QtQuickVcp releases](https://github.com/strahlex/QtQuickVcp/releases)
+
+You can find the **Android** client in the [Google Play Store](https://play.google.com/store/apps/details?id=io.machinekit.appdiscover&hl=de)
+
+If you an idea how to deploy the **iOS** client besides the Apple App Store please contact me.
 
