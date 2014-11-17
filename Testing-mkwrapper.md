@@ -26,7 +26,7 @@ To enable remote communication you have to edit the `REMOTE` variable in the ini
 ## Prepare your Configs
 To use mkwrapper and Machinetalk for your existing configurations you have to do 3 modifications.
 
-### Modify the ini-file
+### Modify the INI-file
 Linuxcnc needs to know which user-inferface it should use. For mkwrapper you need to edit following in the *DISPLAY* section:
 
     DISPLAY = mkwrapper
@@ -40,3 +40,32 @@ For some user-interface you need a running Haltalk server. You can add one to yo
     loadusr -W haltalk
 
 ### Create a Run-Script
+    
+    #!/usr/bin/python
+    
+    import sys
+    import os
+    import subprocess
+    import importlib
+    from machinekit import launcher
+    from time import *
+
+
+    launcher.register_exit_handler()
+    launcher.set_debug_level(5)
+    os.chdir(os.path.dirname(os.path.realpath(__file__)))
+
+    try:
+        launcher.check_installation()                                     # make sure the Machinekit installation is sane
+        launcher.cleanup_session()                                        # cleanup a previous session
+        launcher.load_bbio_file('myoverlay.bbio')                         # load a BBB universal overlay
+        launcher.install_comp('gantry.comp')                              # install a comp HAL component of not already installed
+        launcher.start_process("configserver ../Machineface ../Cetus/")   # start the configserver
+        launcher.start_process('linuxcnc xyz.ini')                        # start linuxcnc
+    except subprocess.CalledProcessError:
+        launcher.end_session()
+        sys.exit(1)
+    
+    while True:
+        sleep(1)
+        launcher.check_processes()
