@@ -3,8 +3,8 @@ If you have no Machinekit installation please follow the installation steps in t
 
 If you already have Machinekit installed make sure it is up to date:
 
-   sudo apt-get update
-   sudo apt-get dist-upgrade
+    sudo apt-get update
+    sudo apt-get dist-upgrade
 
 **NOTE:** When executing the *dist-upgrade* make sure you have only the Debian and the Machinekit repositories activated. Alternatively you can update the according Machinekit packages manually by running `sudo apt-get install <machinekit packages>`. 
 
@@ -80,7 +80,7 @@ At the moment two user interfaces based on QtQuickVcp exist:
 
 [Cetus](https://github.com/strahlex/Cetus.git): a full-featured user interfaces that should provide something like Axis
 
-Clone both user interfaces on your device with Machinekit installed. I recommend forking the user interfaces on GitHub and cloning the fork so you can push modifications upstream quickly. To modify these user interfaces a simple text editor is sufficient. Using a text editor with syntax highlighting for QML might improved the development experience. (e.g. Kate or Qt Creator)
+Clone both user interfaces on your device with Machinekit installed. I recommend forking the user interfaces on *GitHub* and cloning the *fork* so you can push modifications upstream quickly. To modify these user interfaces a simple text editor is sufficient. Using a text editor with syntax highlighting for QML might improved the development experience. (e.g. Kate or Qt Creator)
 
     git clone https://github.com/strahlex/Cetus.git
     git clone https://github.com/strahlex/Machineface.git
