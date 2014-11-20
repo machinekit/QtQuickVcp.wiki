@@ -11,11 +11,8 @@ If you already have Machinekit installed make sure it is up to date:
 ## Prepare Machinekit
 For Machinetalk components to work you need to set the *MACHINEKIT_INI* environment variables. This can be automated by adding a bash script to `/etc/profile.d/`.
 
-    sudo nano /etc/profile.d/machinekit.sh
-
-With the following content:
-
-    export MACHINEKIT_INI=/etc/linuxcnc/machinekit.ini
+    sudo sh -c "echo 'export MACHINEKIT_INI=/etc/linuxcnc/machinekit.ini' > \
+       /etc/profile.d/machinekit.sh"
 
 To enable remote communication you have to edit the `REMOTE` variable in the ini-file:
 
