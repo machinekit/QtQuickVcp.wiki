@@ -6,7 +6,7 @@ If you already have Machinekit installed make sure it is up to date:
     sudo apt-get update
     sudo apt-get upgrade
 
-In some cases you need to make a `dist-upgrade` to upgrade packages from non-debian repositories.
+In some cases you need a `dist-upgrade` to upgrade packages from non-debian repositories.
 
     sudo apt-get dist-upgrade
 
