@@ -4,6 +4,10 @@ If you have no Machinekit installation please follow the installation steps in t
 If you already have Machinekit installed make sure it is up to date:
 
     sudo apt-get update
+    sudo apt-get upgrade
+
+In some cases you need to make a `dist-upgrade` to upgrade packages from non-debian repositories.
+
     sudo apt-get dist-upgrade
 
 **NOTE:** When executing the *dist-upgrade* make sure you have only the Debian and the Machinekit repositories activated. Alternatively you can update the according Machinekit packages manually by running `sudo apt-get install <machinekit packages>`. 
