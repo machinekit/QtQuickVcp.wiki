@@ -9,11 +9,6 @@ If you already have Machinekit installed make sure it is up to date:
 **NOTE:** When executing the *dist-upgrade* make sure you have only the Debian and the Machinekit repositories activated. Alternatively you can update the according Machinekit packages manually by running `sudo apt-get install <machinekit packages>`. 
 
 ## Prepare Machinekit
-For Machinetalk components to work you need to set the *MACHINEKIT_INI* environment variables. This can be automated by adding a bash script to `/etc/profile.d/`.
-
-    sudo sh -c "echo 'export MACHINEKIT_INI=/etc/linuxcnc/machinekit.ini' > \
-       /etc/profile.d/machinekit.sh"
-
 To enable remote communication you have to edit the `REMOTE` variable in the ini-file:
 
     sudo nano /etc/linuxcnc/machinekit.ini
