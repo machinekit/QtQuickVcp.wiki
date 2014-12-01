@@ -16,6 +16,7 @@ First create a Android Stand-alone toolchain:
     cd tmp/
 
     export OUTPUT_DIR=/opt/zeromq-android
+    export RANLIB=/opt/android-toolchain/bin/arm-linux-androideabi-ranlib
 
     git clone https://github.com/zeromq/zeromq4-x.git
     cd zeromq4-x/
