@@ -99,3 +99,6 @@ Now its time to start your configuration:
 It may be useful to start the configuration at boot: [Starting a Machinekit configuration at boot](https://github.com/strahlex/asciidoc-sandbox/wiki/Starting-a-Machinekit-configuration-at-boot)
 
 Now start the Machinekit-Client on the desired platform. For some networks it may be necessary to enter the IP address of the Machinekit device manually (Unicast).
+
+You can also test it on Android:
+[![Get it on Google Play!](https://developer.android.com/images/brand/en_generic_rgb_wo_60.png)](https://play.google.com/store/apps/details?id=io.machinekit.appdiscover)
