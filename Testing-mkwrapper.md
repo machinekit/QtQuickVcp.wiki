@@ -42,34 +42,34 @@ Name it `<name of your configuration>.py` and run `chmod +x <filename>` to make 
 
 **NOTE:** The example run script contains commands that you may not need for your specific setup. Please **READ THE COMMENTS** carefully and remove commands that you do not need.
 ```python
-    #!/usr/bin/python
+#!/usr/bin/python
     
-    import sys
-    import os
-    import subprocess
-    import importlib
-    from machinekit import launcher
-    from time import *
+import sys
+import os
+import subprocess
+import importlib
+from machinekit import launcher
+from time import *
 
 
-    launcher.register_exit_handler()
-    launcher.set_debug_level(5)
-    os.chdir(os.path.dirname(os.path.realpath(__file__)))
+launcher.register_exit_handler()
+launcher.set_debug_level(5)
+os.chdir(os.path.dirname(os.path.realpath(__file__)))
 
-    try:
-        launcher.check_installation()  # make sure the Machinekit installation is sane
-        launcher.cleanup_session()  # cleanup a previous session
-        launcher.load_bbio_file('myoverlay.bbio')  # load a BeagleBone Black universal overlay file
-        launcher.install_comp('gantry.comp')  # install a comp HAL component if not already installed
-        launcher.start_process("configserver ~/Machineface ~/Cetus/")  # start the configserver with Machineface an Cetus user interfaces
-        launcher.start_process('linuxcnc xyz.ini')  # start linuxcnc
-    except subprocess.CalledProcessError:
-        launcher.end_session()
-        sys.exit(1)
+try:
+    launcher.check_installation()  # make sure the Machinekit installation is sane
+    launcher.cleanup_session()  # cleanup a previous session
+    launcher.load_bbio_file('myoverlay.bbio')  # load a BeagleBone Black universal overlay file
+    launcher.install_comp('gantry.comp')  # install a comp HAL component if not already installed
+    launcher.start_process("configserver ~/Machineface ~/Cetus/")  # start the configserver with Machineface an Cetus user interfaces
+    launcher.start_process('linuxcnc xyz.ini')  # start linuxcnc
+except subprocess.CalledProcessError:
+    launcher.end_session()
+    sys.exit(1)
     
-    while True:
-        sleep(1)
-        launcher.check_processes()
+while True:
+    sleep(1)
+    launcher.check_processes()
 ```
 
 ### Modifications for 3D Printers
