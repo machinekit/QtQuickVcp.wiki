@@ -40,7 +40,7 @@ Machinekit configurations need a few actions to be performed before linuxcnc can
 
 Name it `<name of your configuration>.py` and run `chmod +x <filename>` to make it executable.
 
-**NOTE:** The example run script contains commands that you may not need for your specific setup. Please **READ THE COMMENTS** carefully and remove commands that you do not need.
+**NOTE:** The example run script contains commands that you may not need for your specific setup. Please **READ THE COMMENTS** carefully and **REMOVE COMMANDS* that you do not need.
 ```python
 #!/usr/bin/python
     
@@ -67,6 +67,9 @@ except subprocess.CalledProcessError:
     launcher.end_session()
     sys.exit(1)
     
+# loop until script receives exit signal
+# or one of the started applications exited incorrectly
+# cleanup is done automatically
 while True:
     sleep(1)
     launcher.check_processes()
