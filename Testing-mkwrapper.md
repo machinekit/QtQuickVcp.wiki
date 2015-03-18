@@ -40,7 +40,7 @@ Machinekit configurations need a few actions to be performed before linuxcnc can
 
 Name it `<name of your configuration>.py` and run `chmod +x <filename>` to make it executable.
 
-**NOTE:** The example run script contains commands that you may not need for your specific setup. Please **READ THE COMMENTS** carefully and **UNCOMMENT AND MODIFY COMMANDS** that you may need for your setup.
+**NOTE:** The example run script contains commands that you may not need for your specific setup. Please **read the comments** carefully and **uncomment and modify commands** that you may need for your setup.
 ```python
 #!/usr/bin/python
     
