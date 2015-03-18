@@ -40,7 +40,7 @@ Machinekit configurations need a few actions to be performed before linuxcnc can
 
 Name it `<name of your configuration>.py` and run `chmod +x <filename>` to make it executable.
 
-**NOTE:** The example run script contains commands that you may not need for your specific setup. Please **READ THE COMMENTS** carefully and **UNCOMMENT COMMANDS* that you may need for your setup.
+**NOTE:** The example run script contains commands that you may not need for your specific setup. Please **READ THE COMMENTS** carefully and **UNCOMMENT COMMANDS** that you may need for your setup.
 ```python
 #!/usr/bin/python
     
@@ -63,7 +63,6 @@ try:
     # launcher.load_bbio_file('myoverlay.bbio')  # load a BeagleBone Black universal overlay file
     # Uncomment and modify the following line of you have custom HAL components
     # launcher.install_comp('gantry.comp')  # install a comp HAL component if not already installed
-    
     launcher.start_process("configserver ~/Machineface ~/Cetus/")  # start the configserver with Machineface an Cetus user interfaces
     launcher.start_process('linuxcnc xyz.ini')  # start linuxcnc
 except subprocess.CalledProcessError:
