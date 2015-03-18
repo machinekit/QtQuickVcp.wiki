@@ -40,6 +40,8 @@ Machinekit configurations need a few actions to be performed before linuxcnc can
 
 Name it `<name of your configuration>.py` and run `chmod +x <filename>` to make it executable.
 
+*NOTE: The example run script contains commands that you may not need for your specific setup. Please read the comments carefully.*
+
     #!/usr/bin/python
     
     import sys
@@ -57,7 +59,7 @@ Name it `<name of your configuration>.py` and run `chmod +x <filename>` to make 
     try:
         launcher.check_installation()                                     # make sure the Machinekit installation is sane
         launcher.cleanup_session()                                        # cleanup a previous session
-        launcher.load_bbio_file('myoverlay.bbio')                         # load a BBB universal overlay
+        launcher.load_bbio_file('myoverlay.bbio')                         # load a BeagleBone Black universal overlay file
         launcher.install_comp('gantry.comp')                              # install a comp HAL component of not already installed
         launcher.start_process("configserver ../Machineface ../Cetus/")   # start the configserver
         launcher.start_process('linuxcnc xyz.ini')                        # start linuxcnc
