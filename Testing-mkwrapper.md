@@ -93,7 +93,7 @@ Clone both user interfaces on your device with Machinekit installed. I recommend
     git clone https://github.com/strahlex/Machineface.git
 
 ## Install the Machinekit-Client
-For desktop platforms (**Linux, Windows, Mac**) you can find binaries here: [QtQuickVcp releases](https://github.com/strahlex/QtQuickVcp/releases)
+For desktop platforms (**Linux, Windows, Mac**) you can find binaries here: [Machinekit Client releases](http://buildbot.roessler.systems/files/machinekit-client/)
 
 You can find the **Android** client here
 [![Get it on Google Play!](https://developer.android.com/images/brand/en_generic_rgb_wo_60.png)](https://play.google.com/store/apps/details?id=io.machinekit.appdiscover)
