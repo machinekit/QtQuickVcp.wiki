@@ -41,13 +41,13 @@ First create a Android Stand-alone toolchain:
     export OUTPUT_DIR=/opt/protobuf-android
 
     # Latest and greatest, you might prefer 2.5.0 since it is usually installed in your distro
-    #git clone https://github.com/google/protobuf.git
-    #cd protobuf
-    #git checkout 2.6.1
+    git clone https://github.com/google/protobuf.git
+    cd protobuf
+    git checkout v2.6.1
 
-    wget https://protobuf.googlecode.com/files/protobuf-2.5.0.tar.gz
-    tar xfvz protobuf-2.5.0.tar.gz
-    cd protobuf-2.5.0
+    #wget https://protobuf.googlecode.com/files/protobuf-2.5.0.tar.gz
+    #tar xfvz protobuf-2.5.0.tar.gz
+    #cd protobuf-2.5.0
 
     ./autogen.sh
     ./configure --enable-static --disable-shared --host=arm-eabi --with-sysroot=$SYSROOT CC=$CC CXX=$CXX --enable-cross-compile --with-protoc=protoc LIBS="-lc" --prefix=$OUTPUT_DIR
