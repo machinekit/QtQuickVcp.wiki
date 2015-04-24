@@ -122,7 +122,7 @@ VirtualBox Users: Enable 3D acceleration and install VirtualBox Guest Additions 
 * Install Microsoft Visual Studio 2013 Express Edition
 * Install Qt SDK for Windows (Use the MSVC2013 versions)
 * Install Python 2.7 and add the install folder to the Path environemnt variable
-* Install a command line git client (the GitHub client includes one)
+* Install a command line git client (msys Git is fine, select add to Windows Path in setup)
 
 ### ZeroMQ
 Open a cmd window:
