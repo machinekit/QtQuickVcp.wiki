@@ -98,6 +98,8 @@ For desktop platforms (**Linux, Windows, Mac**) you can find binaries here: [Mac
 You can find the **Android** client here
 [![Get it on Google Play!](https://developer.android.com/images/brand/en_generic_rgb_wo_60.png)](https://play.google.com/store/apps/details?id=io.machinekit.appdiscover)
 
+Please note: the Android client installed on Android >= 5.0 is not able to discover Machinekit.
+
 If you an idea how to deploy the **iOS** client besides the Apple App Store please contact me.
 
 ## Test it
