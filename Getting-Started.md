@@ -1,0 +1,1 @@
+For now take a look at [Testing mkwrapper](https://github.com/strahlex/QtQuickVcp/wiki/Testing-mkwrapper)
