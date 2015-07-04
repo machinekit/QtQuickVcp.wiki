@@ -9,4 +9,12 @@ variant = with one extruder
 #+END_EXAMPLE
 More examples can be found here [[https://github.com/strahlex/MendelMax-CRAMPS/blob/master/launcher.ini][MendelMax-CRAMPS]] and here [[https://github.com/thecooltool/machinekit-configs/blob/master/launcher.ini][thecooltool-config]]
 
+Once you have create a `launcher.ini` file and you configuration is ready for testing you can start mklauncher by typing following command:
+#+BEGIN_EXAMPLE
+mklauncher .
+#+END_EXAMPLE
+The dot in the end means that mklauncher will recursively search for `launcher.ini` files in the current directory. NOTE that this can be very slow if you do this in your home directory.
+
+Once you have successfully launched mklauncher you are ready to connect using the [[https://github.com/strahlex/MachinekitClient][MachinekitClient]].
+
 If you have a embedded Machinekit setup e.g. on the BeagleBone Black, it is recommended to start mklauncher at boot using systemd. Use this guide for reference: [[https://github.com/strahlex/asciidoc-sandbox/blob/master/Starting-a-Machinekit-configuration-at-boot.md][Starting a Machinekit configuration at boot]] or use this script [[https://gist.github.com/strahlex/3eaa42f79f7a19e2244a][register.py]]
