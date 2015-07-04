@@ -7,6 +7,6 @@ description = DIY 3D printer
 command = python run.py
 variant = with one extruder
 #+END_EXAMPLE
-More examples can be found here https://github.com/strahlex/MendelMax-CRAMPS/blob/master/launcher.ini and here https://github.com/thecooltool/machinekit-configs/blob/master/launcher.ini
+More examples can be found here [https://github.com/strahlex/MendelMax-CRAMPS/blob/master/launcher.ini] and here https://github.com/thecooltool/machinekit-configs/blob/master/launcher.ini
 
 If you have a embedded Machinekit setup e.g. on the BeagleBone Black, it is recommended to start mklauncher at boot using systemd. Use this guide for reference: https://github.com/strahlex/asciidoc-sandbox/blob/master/Starting-a-Machinekit-configuration-at-boot.md or use this script https://gist.github.com/strahlex/3eaa42f79f7a19e2244a
