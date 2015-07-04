@@ -110,3 +110,6 @@ Now its time to start your configuration:
 It may be useful to start the configuration at boot: [Starting a Machinekit configuration at boot](https://github.com/strahlex/asciidoc-sandbox/wiki/Starting-a-Machinekit-configuration-at-boot)
 
 Now start the Machinekit-Client on the desired platform. For some networks it may be necessary to enter the IP address of the Machinekit device manually (Unicast).
+
+## Setup mklauncher
+With newer versions of QtQuickVcp the entry point for the MachinekitClient has been changed to the mklauncher service. Please follow the steps here for more details [Using mklauncher](https://github.com/strahlex/QtQuickVcp/wiki/Using-mklauncher)
