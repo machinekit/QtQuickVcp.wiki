@@ -32,6 +32,11 @@ First create a Android Stand-alone toolchain:
     cd zeromq4-x/
     git checkout v4.0.5
 
+    # fix compile problems
+    mv tools/curve_keygen.c tools/curve_keygen.cpp
+    sed -i 's/\.c\>/&pp/' tools/Makefile.am
+    rm -f tools/.deps/curve_keygen.Po
+
     ./autogen.sh
     ./configure --enable-static --disable-shared --host=arm-linux-androideabi --prefix=$OUTPUT_DIR \
     LDFLAGS="-L$OUTPUT_DIR/lib" CPPFLAGS="-fPIC -I$OUTPUT_DIR/include" LIBS="-lgcc"
