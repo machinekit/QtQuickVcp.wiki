@@ -9,6 +9,13 @@ First create a Android Stand-alone toolchain:
     sudo ~/bin/android-ndk/build/tools/make-standalone-toolchain.sh --install-dir=/opt/android-toolchain --arch=arm
     export PATH=/opt/android-toolchain/bin:$PATH
 
+### libsodium
+   sh autogen.sh
+   ./configure --enable-static --disable-shared --prefix=$OUTPUT_DIR
+   make
+   sudo make install
+
+
 ### ZeroMQ
 **Alter and execute the following commands**
 
