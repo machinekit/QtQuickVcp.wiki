@@ -10,6 +10,8 @@ First create a Android Stand-alone toolchain:
     export PATH=/opt/android-toolchain/bin:$PATH
 
 ### libsodium
+Not yet necessary. Skip this step.
+
    git clone https://github.com/jedisct1/libsodium.git
    cd libsodium
    git checkout v1.0.3
