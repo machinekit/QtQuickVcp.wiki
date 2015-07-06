@@ -6,7 +6,7 @@
 ### Stand-alone Android toolchain
 First create a Android Stand-alone toolchain:
 
-    sudo ~/bin/android-ndk/build/tools/make-standalone-toolchain.sh --install-dir=/opt/android-toolchain
+    sudo ~/bin/android-ndk/build/tools/make-standalone-toolchain.sh --install-dir=/opt/android-toolchain --arch=arm
     export PATH=/opt/android-toolchain/bin:$PATH
 
 ### ZeroMQ
