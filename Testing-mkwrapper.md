@@ -13,7 +13,7 @@ In some cases you need a `dist-upgrade` to upgrade packages from non-debian repo
 **NOTE:** When executing the `dist-upgrade` make sure you have only the Debian and the Machinekit repositories activated. Alternatively you can update the according Machinekit packages manually by running `sudo apt-get install <machinekit packages>`. 
 
 ## Prepare Machinekit
-To enable remote communication you have to edit the `REMOTE` variable in the ini-file:
+To enable remote communication you have to set `REMOTE` variable to `1` in the ini-file:
 
     sudo nano /etc/linuxcnc/machinekit.ini
 
