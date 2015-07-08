@@ -63,10 +63,6 @@ Not yet necessary. Skip this step.
     cd protobuf
     git checkout v2.6.1
 
-    #wget https://protobuf.googlecode.com/files/protobuf-2.5.0.tar.gz
-    #tar xfvz protobuf-2.5.0.tar.gz
-    #cd protobuf-2.5.0
-
     ./autogen.sh
     ./configure --enable-static --disable-shared --host=arm-eabi --with-sysroot=$SYSROOT CC=$CC CXX=$CXX --enable-cross-compile --with-protoc=protoc LIBS="-lc" --prefix=$OUTPUT_DIR
     make
