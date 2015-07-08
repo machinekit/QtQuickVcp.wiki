@@ -2,6 +2,7 @@
 ## Prerequirements
 * Install Qt SDK for Android
 * Download and extract Android NDK and SDK
+* Install curl
 
 ### Stand-alone Android toolchain
 First create a Android Stand-alone toolchain:
