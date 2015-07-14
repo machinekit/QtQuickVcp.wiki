@@ -68,7 +68,7 @@ Not yet necessary. Skip this step.
     make
     sudo make install
     
-# Mac OSX and iOS
+# Mac - OS X and iOS
 ## Prerequirements
 * install XCode from the App Store
 * install [MacPorts](http://www.macports.org/install.php)
@@ -83,7 +83,7 @@ Then run
 
 Installs ZeroMQ libraries for iOS to `/opt/zeromq-ios`
 
-    mdir tmp
+    mkdir tmp
     cd tmp
     git clone https://github.com/strahlex/libzmq-ios
     cd libzmq-ios
