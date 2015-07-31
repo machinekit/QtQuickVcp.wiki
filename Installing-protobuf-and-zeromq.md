@@ -76,7 +76,7 @@ Not yet necessary. Skip this step.
 Then run
 
     sudo port selfupdate
-    sudo port install libtool automake m4 autoconf pkgconfig zmq-devel py-protobuf protobuf-cpp
+    sudo port install libtool automake m4 autoconf pkgconfig zmq-devel
 
 
 ### ZeroMQ
@@ -91,7 +91,18 @@ Installs ZeroMQ libraries for iOS to `/opt/zeromq-ios`
     sudo ./libzmq-ios.sh
 
 ### protobuf
+#### OSX
+Since Yosemite one needs to compile a protobuf library that is compatible with libstdc+++.
 
+    git clone https://github.com/google/protobuf.git
+    cd protobuf
+    git checkout v2.6.1
+    sh autogen.sh
+    ./configure --disable-shared --enable-static --prefix=/opt/local CC=clang CXX=clang++ CXXFLAGS="-std=c++11 -stdlib=libstdc++ -O3" LDFLAGS="-stdlib=libstdc++"
+    make
+    sudo make install
+
+#### iOS
 See https://gist.github.com/strahlex/847dc5f320a21f1a9977 installs protobuf to `/opt/protobuf-ios`
 
     curl    https://gist.githubusercontent.com/strahlex/847dc5f320a21f1a9977/raw/f3baa89c9aa7ff3300d4453b847fc3d786d02ba8/build-protobuf-2.6.1.sh --output build-protobuf-2.6.1.sh
