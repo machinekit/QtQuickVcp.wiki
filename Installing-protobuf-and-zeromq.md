@@ -70,7 +70,8 @@ Not yet necessary. Skip this step.
     
 # Mac - OS X and iOS
 ## Prerequirements
-* install XCode from the App Store
+* Install XCode from the App Store
+* Install command line tools see: http://railsapps.github.io/xcode-command-line-tools.html
 * install [MacPorts](http://www.macports.org/install.php)
 
 Then run
