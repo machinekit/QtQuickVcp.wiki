@@ -76,11 +76,22 @@ Not yet necessary. Skip this step.
 Then run
 
     sudo port selfupdate
-    sudo port install libtool automake m4 autoconf pkgconfig zmq-devel
+    sudo port install libtool automake m4 autoconf pkgconfig
 
 
 ### ZeroMQ
+#### OSX
+Install ZeroMQ to `/opt/local`
 
+    git clone https://github.com/zeromq/zeromq4-x.git
+    cd zeromq4-x
+    git checkout v4.0.5
+    sh autogen.sh
+    ./configure --disable-static --enable-shared --prefix=/opt/local CC=clang CXX=clang++ CXXFLAGS="-std=c++11 -stdlib=libstdc++ -O3" LDFLAGS="-stdlib=libstdc++"
+    make
+    sudo make install
+
+#### iOS
 Installs ZeroMQ libraries for iOS to `/opt/zeromq-ios`
 
     mkdir tmp
