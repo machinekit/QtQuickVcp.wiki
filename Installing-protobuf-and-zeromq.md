@@ -196,6 +196,16 @@ Wait a few seconds until parsing the header files is finished. Then select the R
 Now right click on the libprotobuf project in the Solutions Explorer and click build.
 
 Repeat this step for libprotobuf-lite, libprotoc and protoc.
+
+Even if you have the option to use MSVC2015, use MSVC2013 instead by changing the platform tool set to Visual Studio 2013,
+as you will get this kind of compiler error with MSVC2015:  
+````
+error C2338: <hash_*> is deprecated and will be REMOVED. Please use <unordered_*>.  
+You can define _SILENCE_STDEXT_HASH_DEPRECATION_WARNINGS to acknowledge that you have received this warning.  
+````
+If MSVC2015 is the only option you have, add  `_SILENCE_STDEXT_HASH_DEPRECATION_WARNINGS=1;`  to "Preprocessor Definitions" entry under Project Porperties.  
+See also [C++ Hash Deprecation Warning](http://stackoverflow.com/q/30430789/4599792)
+
 **TODO**
 
 # Sailfish OS
