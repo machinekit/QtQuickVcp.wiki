@@ -187,7 +187,7 @@ Open a cmd window:
     cd /
     git clone https://github.com/google/protobuf.git
     cd protobuf
-    git checkout 2.6.1
+    git checkout v2.6.1
 
 Now start VS Express 2013 for Desktop and open the solution protobuf\vsprojects\protobuf.sln say yes to migrating the project to MSVC2013.
 
