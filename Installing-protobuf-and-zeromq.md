@@ -203,7 +203,7 @@ as you will get this kind of compiler error with MSVC2015:
 error C2338: <hash_*> is deprecated and will be REMOVED. Please use <unordered_*>.  
 You can define _SILENCE_STDEXT_HASH_DEPRECATION_WARNINGS to acknowledge that you have received this warning.  
 ````
-If MSVC2015 is the only option you have, add  `_SILENCE_STDEXT_HASH_DEPRECATION_WARNINGS=1;`  to "Preprocessor Definitions" entry under Project Porperties.  
+If MSVC2015 is the only option you have, add  `_SILENCE_STDEXT_HASH_DEPRECATION_WARNINGS=1;`  to "Preprocessor Definitions" entry under Project Properties.  
 See also [C++ Hash Deprecation Warning](http://stackoverflow.com/q/30430789/4599792)
 
 **TODO**
