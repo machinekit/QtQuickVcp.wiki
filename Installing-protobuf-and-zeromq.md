@@ -135,7 +135,7 @@ Use this script: https://gist.github.com/strahlex/e4b9137710e23723ab7a or
     cd tmp
     git clone https://github.com/google/protobuf.git
     cd protobuf
-    git checkout 2.6.1
+    git checkout v2.6.1
     ./autogen.sh
     ./configure
     make
