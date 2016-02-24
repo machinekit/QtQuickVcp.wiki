@@ -193,8 +193,6 @@ Now start VS Express 2013 for Desktop and open the solution protobuf\vsprojects\
 
 Wait a few seconds until parsing the header files is finished. Then select the Release build.
 
-Visual Studio 2015: add ´#define _SILENCE_STDEXT_HASH_DEPRECATION_WARNINGS 1´ to ´google/protobuf/stubs/hash.h´
-
 Now right click on the libprotobuf project in the Solutions Explorer and click build.
 
 Repeat this step for libprotobuf-lite, libprotoc and protoc.
