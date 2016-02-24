@@ -177,9 +177,11 @@ Now right click on the libzmq project in the Solutions Explorer and click build.
 
 Now select the x64 build.
 
-Now right click on the libzmq project in the Solutions Explorer and click build.
+Now right click on the `libzmq11` project in the Solutions Explorer and click build.
 
-Copy the libzmq.dlls in the correct Qt folder.
+Copy the `libzmq.dll` and ´libzmq.pdb` files from `zeromq4-x\bin\Win32` to the `Qt\<version>\<release>\bin` folder.
+
+Same for `x64`
 
 ### protobuf
 Open a cmd window:
@@ -196,6 +198,12 @@ Wait a few seconds until parsing the header files is finished. Then select the R
 Now right click on the libprotobuf project in the Solutions Explorer and click build.
 
 Repeat this step for libprotobuf-lite, libprotoc and protoc.
+
+Copy the `libprotobuf.lib` files from `protobuf\vsprojects\Release` to the `Qt\<version>\<release>\lib` folder.
+
+Copy the `libprotobuf.pdb` files from `protobuf\vsprojects\Release` to the `Qt\<version>\<release>\bin` folder.
+
+Repeat for `x64` in `protobuf\vsprojects\x64\Release`.
 
 Even if you have the option to use MSVC2015, use MSVC2013 instead by changing the platform tool set to Visual Studio 2013,
 as you will get this kind of compiler error with MSVC2015:  
