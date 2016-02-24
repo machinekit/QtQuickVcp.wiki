@@ -179,7 +179,7 @@ Now select the x64 build.
 
 Now right click on the `libzmq11` project in the Solutions Explorer and click build.
 
-Copy the `libzmq.dll` and ´libzmq.pdb` files from `zeromq4-x\bin\Win32` to the `Qt\<version>\<release>\bin` folder.
+Copy the `libzmq.dll` and `libzmq.pdb` files from `zeromq4-x\bin\Win32` to the `Qt\<version>\<release>\bin` folder.
 
 Same for `x64`
 
