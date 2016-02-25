@@ -163,6 +163,8 @@ VirtualBox Users: Enable 3D acceleration and install VirtualBox Guest Additions 
 * Install [Qt SDK](http://www.qt.io/download-open-source/) for Windows (Use the MSVC2015 or MSVC2013 version depending on Visual Studio)
 * Install [Python 2.7](https://www.python.org/download/releases/2.7/) and add the install folder to the Path environment variable
 * Install a git command line client (VS2015 comes with Python or [Git for Windows](https://git-for-windows.github.io/) is fine, select add to Windows Path in setup)
+* Create a link from your users directory to `C:\bin`
+ * Run in cmd window as administrator: `mklink /D C:\Users\%USERNAME%\bin C:\bin`
 
 ### ZeroMQ
 Open a cmd window:
