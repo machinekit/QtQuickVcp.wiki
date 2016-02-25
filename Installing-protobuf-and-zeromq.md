@@ -11,16 +11,15 @@ First create a Android Stand-alone toolchain:
     export PATH=/opt/android-toolchain/bin:$PATH
 
 ### libsodium
-Not yet necessary. Skip this step.
+*Not yet necessary. Skip this step.*
 
-   git clone https://github.com/jedisct1/libsodium.git
-   cd libsodium
-   git checkout v1.0.3
-   sh autogen.sh
-   ./configure --enable-static --disable-shared --prefix=$OUTPUT_DIR
-   make
-   sudo make install
-
+    git clone https://github.com/jedisct1/libsodium.git
+    cd libsodium
+    git checkout v1.0.3
+    sh autogen.sh
+    ./configure --enable-static --disable-shared --prefix=$OUTPUT_DIR
+    make
+    sudo make install
 
 ### ZeroMQ
 **Alter and execute the following commands**
