@@ -156,10 +156,12 @@ Use this script: https://gist.github.com/strahlex/e4b9137710e23723ab7a or
 VirtualBox Users: Enable 3D acceleration and install VirtualBox Guest Additions for OpenGL to work.
 
 ## Prerequirements
-* Install Microsoft Visual Studio 2013 Express Edition
-* Install Qt SDK for Windows (Use the MSVC2013 versions)
-* Install Python 2.7 and add the install folder to the Path environemnt variable
-* Install a command line git client (msys Git is fine, select add to Windows Path in setup)
+* Install Microsoft Visual Studio of your choice
+ * [2015 Community Edition](https://www.visualstudio.com/en-us/downloads/download-visual-studio-vs.aspx)
+ * [2013 Express Edition](https://www.microsoft.com/en-us/download/details.aspx?id=44914)
+* Install Qt SDK for Windows (Use the MSVC2015 or MSVC2013 version depending on Visual Studio)
+* Install Python 2.7 and add the install folder to the Path environment variable
+* Install a command line git client (VS2015 comes with Python or msys Git is fine, select add to Windows Path in setup)
 
 ### ZeroMQ
 Open a cmd window:
@@ -205,6 +207,7 @@ Copy the `libprotobuf.pdb` files from `protobuf\vsprojects\Release` to the `Qt\<
 
 Repeat for `x64` in `protobuf\vsprojects\x64\Release`.
 
+#### MSVC2015
 Even if you have the option to use MSVC2015, use MSVC2013 instead by changing the platform tool set to Visual Studio 2013,
 as you will get this kind of compiler error with MSVC2015:  
 ````
