@@ -1,7 +1,7 @@
 # Android
 ## Prerequirements
 * Install Qt SDK for Android
-* Download and extract Android NDK and SDK
+* Download and extract [Android NDK](http://developer.android.com/ndk/downloads/index.html) and [Android SDK](http://developer.android.com/sdk/index.html#Other)
 * Install curl
 
 ### Stand-alone Android toolchain
