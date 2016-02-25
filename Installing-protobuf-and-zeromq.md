@@ -156,6 +156,7 @@ Use this script: https://gist.github.com/strahlex/e4b9137710e23723ab7a or
 VirtualBox Users: Enable 3D acceleration and install VirtualBox Guest Additions for OpenGL to work.
 
 ## Prerequirements
+* Install everything to `C:\bin`
 * Install Microsoft Visual Studio of your choice
  * [2015 Community Edition](https://www.visualstudio.com/en-us/downloads/download-visual-studio-vs.aspx)
  * [2013 Express Edition](https://www.microsoft.com/en-us/download/details.aspx?id=44914)
@@ -166,12 +167,12 @@ VirtualBox Users: Enable 3D acceleration and install VirtualBox Guest Additions 
 ### ZeroMQ
 Open a cmd window:
 
-    cd /
+    cd C:\bin
     git clone https://github.com/zeromq/zeromq4-x.git
     cd zeromq4-x
     git checkout v4.0.5
 
-Now start VS Express 2013 for Desktop and open the solution -C:\zeromq4-x\builds\msvc\msvc11.sln- say yes to migrating the project to MSVC2013.
+Now start Visual Studio and open the solution `C:\zeromq4-x\builds\msvc\msvc11.sln` say yes to migrating the project to the new format.
 
 Wait a few seconds until parsing the header files is finished. Then select the Release build.
 
@@ -188,12 +189,12 @@ Same for `x64`
 ### protobuf
 Open a cmd window:
 
-    cd /
+    cd C:\bin
     git clone https://github.com/google/protobuf.git
     cd protobuf
     git checkout v2.6.1
 
-Now start Visual Studio and open the solution `protobuf\vsprojects\protobuf.sln` say yes to migrating the project to the new format.
+Now start Visual Studio and open the solution `C:\protobuf\vsprojects\protobuf.sln` say yes to migrating the project to the new format.
 
 Wait a few seconds until parsing the header files is finished. Then select the Release build.
 
