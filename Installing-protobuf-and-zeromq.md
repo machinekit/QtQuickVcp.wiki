@@ -159,9 +159,9 @@ VirtualBox Users: Enable 3D acceleration and install VirtualBox Guest Additions 
 * Install Microsoft Visual Studio of your choice
  * [2015 Community Edition](https://www.visualstudio.com/en-us/downloads/download-visual-studio-vs.aspx)
  * [2013 Express Edition](https://www.microsoft.com/en-us/download/details.aspx?id=44914)
-* Install Qt SDK for Windows (Use the MSVC2015 or MSVC2013 version depending on Visual Studio)
-* Install Python 2.7 and add the install folder to the Path environment variable
-* Install a command line git client (VS2015 comes with Python or msys Git is fine, select add to Windows Path in setup)
+* Install [Qt SDK](http://www.qt.io/download-open-source/) for Windows (Use the MSVC2015 or MSVC2013 version depending on Visual Studio)
+* Install [Python 2.7](https://www.python.org/download/releases/2.7/) and add the install folder to the Path environment variable
+* Install a git command line client (VS2015 comes with Python or [Git for Windows](https://git-for-windows.github.io/) is fine, select add to Windows Path in setup)
 
 ### ZeroMQ
 Open a cmd window:
