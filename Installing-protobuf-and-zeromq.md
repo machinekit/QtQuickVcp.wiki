@@ -15,7 +15,7 @@ First create a Android Stand-alone toolchain:
 
     git clone https://github.com/jedisct1/libsodium.git
     cd libsodium
-    git checkout v1.0.3
+    git checkout v1.0.8
     sh autogen.sh
     ./configure --enable-static --disable-shared --prefix=$OUTPUT_DIR
     make
@@ -32,7 +32,7 @@ Alter and execute the following commands
 
     git clone https://github.com/zeromq/zeromq4-x.git
     cd zeromq4-x/
-    git checkout v4.0.5
+    git checkout v4.0.7
 
     # fix compile problems
     mv tools/curve_keygen.c tools/curve_keygen.cpp
