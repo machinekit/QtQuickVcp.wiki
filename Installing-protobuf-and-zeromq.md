@@ -88,7 +88,7 @@ Install ZeroMQ to `/opt/local`
 
     git clone https://github.com/zeromq/zeromq4-x.git
     cd zeromq4-x
-    git checkout v4.0.5
+    git checkout v4.0.7
     sh autogen.sh
     ./configure --disable-static --enable-shared --prefix=/opt/local CC=clang CXX=clang++ CXXFLAGS="-std=c++11 -stdlib=libstdc++ -O3" LDFLAGS="-stdlib=libstdc++"
     make
@@ -147,7 +147,7 @@ Use this script: https://gist.github.com/strahlex/e4b9137710e23723ab7a or
     
     git clone https://github.com/zeromq/zeromq4-x.git
     cd zeromq4-x/
-    git checkout v4.0.5
+    git checkout v4.0.7
     ./autogen.sh
     ./configure     # add other options here
     make
@@ -174,7 +174,7 @@ Open a cmd window:
     cd C:\bin
     git clone https://github.com/zeromq/zeromq4-x.git
     cd zeromq4-x
-    git checkout v4.0.5
+    git checkout v4.0.7
 
 Now start Visual Studio and open the solution `C:\zeromq4-x\builds\msvc\msvc11.sln` say yes to migrating the project to the new format.
 
