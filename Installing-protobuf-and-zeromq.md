@@ -103,7 +103,7 @@ Installs ZeroMQ libraries for iOS to `/opt/zeromq-ios`
 
 ### protobuf
 #### OSX
-Since Yosemite one needs to compile a protobuf library that is compatible with libstdc+++.
+Since Yosemite one needs to compile a protobuf library that is compatible with libstdc++.
 
     git clone https://github.com/google/protobuf.git
     cd protobuf
