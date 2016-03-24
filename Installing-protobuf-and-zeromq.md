@@ -69,6 +69,7 @@ Alter and execute the following commands
     
 # Mac - OS X and iOS
 ## Prerequirements
+* Update OSX to the latest version (or you may not be able to deploy to your device)
 * Install XCode from the App Store
 * Install command line tools see: http://railsapps.github.io/xcode-command-line-tools.html
 * install [MacPorts](http://www.macports.org/install.php)
