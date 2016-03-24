@@ -1,5 +1,5 @@
 # Android
-## Prerequirements
+## Prerequisites
 * Install Qt SDK for Android
 * Download and extract [Android NDK](http://developer.android.com/ndk/downloads/index.html) and [Android SDK](http://developer.android.com/sdk/index.html#Other)
 * Install curl
@@ -68,7 +68,7 @@ Alter and execute the following commands
     sudo make install
     
 # Mac - OS X and iOS
-## Prerequirements
+## Prerequisites
 * Update OSX to the latest version (or you may not be able to deploy to your device)
 * Install XCode from the App Store
 * Install command line tools see: http://railsapps.github.io/xcode-command-line-tools.html
@@ -155,7 +155,7 @@ Use this script: https://gist.github.com/strahlex/e4b9137710e23723ab7a or
 # Windows
 VirtualBox Users: Enable 3D acceleration and install VirtualBox Guest Additions for OpenGL to work.
 
-## Prerequirements
+## Prerequisites
 * Install everything to `C:\bin`
 * Install Microsoft Visual Studio of your choice
  * [2015 Community Edition](https://www.visualstudio.com/en-us/downloads/download-visual-studio-vs.aspx)
