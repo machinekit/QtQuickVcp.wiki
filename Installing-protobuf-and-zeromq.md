@@ -1,6 +1,7 @@
 # Android
+Build instruction for Android toolchain on Linux
 ## Prerequisites
-* Install Qt SDK for Android
+* Install [Qt SDK for Android](http://www.qt.io/download-open-source/)
 * Download and extract [Android NDK](http://developer.android.com/ndk/downloads/index.html) and [Android SDK](http://developer.android.com/sdk/index.html#Other)
 * Install curl
 
@@ -70,9 +71,10 @@ Alter and execute the following commands
 # Mac - OS X and iOS
 ## Prerequisites
 * Update OSX to the latest version (or you may not be able to deploy to your device)
-* Install XCode from the App Store
-* Install command line tools see: http://railsapps.github.io/xcode-command-line-tools.html
-* install [MacPorts](http://www.macports.org/install.php)
+* Install [XCode from the App Store](https://itunes.apple.com/us/app/xcode/id497799835)
+* Install [XCode command line tools](http://railsapps.github.io/xcode-command-line-tools.html)
+* Install [MacPorts](http://www.macports.org/install.php)
+* Install [Qt SDK for Mac OSX and iOS](http://www.qt.io/download-open-source/)
 
 Then run
 
